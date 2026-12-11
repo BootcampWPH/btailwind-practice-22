@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Hasil build
+dist/
+*.tsbuildinfo
+.vite/
+
+# Environment & rahasia
+.env
+.env.*
+!.env.example
+
+# Log
+*.log
+npm-debug.log*
+
+# Claude
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+
+# Editor & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
